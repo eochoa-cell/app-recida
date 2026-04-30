@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberShield Academy - Registro</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --neon-green: #00ff41;
+            --cyber-blue: #00d4ff;
+            --dark-bg: #0a0b10;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: #e0e0e0;
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .mono { font-family: 'JetBrains Mono', monospace; }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 24px;
+        }
+
+        .neon-border:focus {
+            outline: none;
+            border-color: var(--neon-green);
+            box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, var(--neon-green), var(--cyber-blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .cyber-button {
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            background: linear-gradient(90deg, #00ff41, #00d4ff);
+            color: #000;
+            font-weight: 700;
+        }
+
+        .cyber-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 25px rgba(0, 212, 255, 0.5);
+        }
+
+        .floating-element {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0a0b10; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--neon-green); }
+
+        .status-dot {
+            width: 8px;
+            height: 8px;
+            background-color: var(--neon-green);
+            border-radius: 50%;
+            display: inline-block;
+            margin-right: 8px;
+            box-shadow: 0 0 8px var(--neon-green);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.4; }
+            100% { opacity: 1; }
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Navegación -->
+    <nav class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+        <div class="text-2xl font-extrabold tracking-tighter flex items-center">
+            <span class="text-white">CYBER</span><span class="gradient-text">SHIELD</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-gray-400">
+            <a href="#" class="hover:text-white transition-colors">Programa</a>
+            <a href="#" class="hover:text-white transition-colors">Certificaciones</a>
+            <a href="#" class="hover:text-white transition-colors">Mentores</a>
+        </div>
+        <div class="text-xs mono text-gray-500">
+            <span class="status-dot"></span> SISTEMA ACTIVO
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto px-6 py-12 grid lg:grid-cols-2 gap-16 items-center">
+        
+        <!-- Columna Izquierda: Información -->
+        <div class="space-y-8">
+            <div class="inline-block px-4 py-1 rounded-full border border-green-500/30 bg-green-500/10 text-green-400 text-xs font-bold tracking-widest uppercase">
+                Inscripciones Abiertas - Cohorte 2024
+            </div>
+            <h1 class="text-5xl lg:text-7xl font-extrabold leading-tight">
+                Domina el arte de la <br>
+                <span class="gradient-text">Ciberdefensa</span>
+            </h1>
+            <p class="text-gray-400 text-lg max-w-xl leading-relaxed">
+                Únete a la academia líder en seguridad ofensiva y defensiva. Aprende de expertos activos en la industria y obtén certificaciones reconocidas globalmente.
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 pt-4">
+                <div class="glass-card p-4">
+                    <div class="text-2xl font-bold text-white mb-1">400+</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-tighter">Horas de Práctica</div>
+                </div>
+                <div class="glass-card p-4">
+                    <div class="text-2xl font-bold text-white mb-1">Capture The Flag</div>
+                    <div class="text-xs text-gray-500 uppercase tracking-tighter">Eventos Semanales</div>
+                </div>
+            </div>
+
+            <!-- Previsualización de Módulos -->
+            <div class="space-y-4 pt-8">
+                <h3 class="text-sm font-bold uppercase tracking-widest text-gray-500">Lo que aprenderás:</h3>
+                <div class="flex flex-wrap gap-3">
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded text-xs">Ethical Hacking</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded text-xs">Network Security</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded text-xs">Forensics</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded text-xs">Malware Analysis</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Columna Derecha: Formulario de Registro -->
+        <div class="relative">
+            <!-- Decoración de fondo -->
+            <div class="absolute -top-20 -right-20 w-64 h-64 bg-blue-500/10 blur-[100px] rounded-full"></div>
+            <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-green-500/10 blur-[100px] rounded-full"></div>
+
+            <div class="glass-card p-8 lg:p-10 relative z-10">
+                <h2 class="text-2xl font-bold mb-6 flex items-center">
+                    <svg class="w-6 h-6 mr-3 text-cyan-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 16l-4-4m0 0l4-4m-4 4h14m-5 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h7a3 3 0 013 3v1" />
+                    </svg>
+                    Formulario de Alistamiento
+                </h2>
+
+                <form id="registrationForm" class="space-y-5">
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="space-y-2">
+                            <label class="text-xs font-semibold text-gray-500 uppercase ml-1">Nombre</label>
+                            <input type="text" placeholder="Ej. John" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white neon-border transition-all" required>
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-semibold text-gray-500 uppercase ml-1">Apellido</label>
+                            <input type="text" placeholder="Ej. Doe" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white neon-border transition-all" required>
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-gray-500 uppercase ml-1">Correo Institucional</label>
+                        <input type="email" placeholder="nombre@ejemplo.com" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white neon-border transition-all" required>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-semibold text-gray-500 uppercase ml-1">Nivel de Experiencia</label>
+                        <select class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white neon-border transition-all appearance-none">
+                            <option class="bg-gray-900">Principiante (Noob)</option>
+                            <option class="bg-gray-900">Intermedio (Script Kiddie)</option>
+                            <option class="bg-gray-900">Avanzado (White Hat)</option>
+                        </select>
+                    </div>
+
+                    <div class="pt-4">
+                        <button type="submit" class="cyber-button w-full py-4 rounded-xl flex items-center justify-center space-x-2">
+                            <span>INICIAR INSCRIPCIÓN</span>
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <p class="text-[10px] text-center text-gray-600 mt-4 px-4 leading-tight">
+                        Al registrarte, aceptas nuestros términos de uso ético y política de privacidad de datos.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer Simple -->
+    <footer class="max-w-7xl mx-auto px-8 py-10 border-t border-white/5 mt-20 flex flex-col md:flex-row justify-between items-center text-gray-600 text-xs uppercase tracking-widest">
+        <div>© 2024 CyberShield Academy. All rights reserved.</div>
+        <div class="flex space-x-6 mt-4 md:mt-0">
+            <a href="#" class="hover:text-cyan-400">Security Labs</a>
+            <a href="#" class="hover:text-cyan-400">API Documentation</a>
+            <a href="#" class="hover:text-cyan-400">Legal</a>
+        </div>
+    </footer>
+
+    <!-- Notificación de éxito (Oculta por defecto) -->
+    <div id="successModal" class="fixed inset-0 bg-black/80 backdrop-blur-md z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-card max-w-sm w-full p-8 text-center border-green-500/50">
+            <div class="w-20 h-20 bg-green-500/20 rounded-full flex items-center justify-center mx-auto mb-6">
+                <svg class="w-10 h-10 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7" />
+                </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-2 uppercase italic">Acceso Concedido</h3>
+            <p class="text-gray-400 mb-8">Tus credenciales han sido enviadas para verificación manual. Revisa tu correo pronto.</p>
+            <button onclick="closeModal()" class="w-full bg-white text-black font-bold py-3 rounded-lg hover:bg-gray-200 transition-colors">
+                VOLVER AL TERMINAL
+            </button>
+        </div>
+    </div>
+
+    <script>
+        const form = document.getElementById('registrationForm');
+        const modal = document.getElementById('successModal');
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            // Animación de carga simulada
+            const btn = form.querySelector('button');
+            const originalText = btn.innerHTML;
+            btn.innerHTML = '<span class="animate-pulse">CIFRANDO DATOS...</span>';
+            btn.disabled = true;
+
+            setTimeout(() => {
+                modal.classList.remove('hidden');
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                form.reset();
+            }, 1500);
+        });
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
